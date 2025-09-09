@@ -18,7 +18,7 @@ public class Main {
         double heightM;
 
         if (choice.equals("2")) {
-            // Imperial input
+
             System.out.println("What's your weight (lbs)?");
             double weightLbs = Double.parseDouble(sc.nextLine().trim().replace(',', '.'));
             weightKg = HealthService.lbsToKg(weightLbs);
@@ -28,7 +28,7 @@ public class Main {
             heightM = HealthService.inchToMeters(heightIn);
 
         } else {
-            // Metric input
+
             System.out.println("What's your weight (kg)?");
             double weightMetric = Double.parseDouble(sc.nextLine().trim().replace(',', '.'));
             weightKg = weightMetric;
