@@ -1,6 +1,6 @@
 public class HealthService {
 
-    // ---- Konverze jednotek ----
+
     public static double lbsToKg(double lbs) {
         return lbs * 0.45359237;
     }
@@ -22,7 +22,7 @@ public class HealthService {
         if (bmi < 18.5) return "Underweight";
         if (bmi < 25.0) return "Normal weight";
         if (bmi < 30.0) return "Overweight";
-        return "Obesity";
+        return "Tulo";
     }
 
     public static double maximumHeartRate(int ageYears) {

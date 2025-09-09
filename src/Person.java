@@ -1,8 +1,8 @@
 public class Person {
     private final String name;
-    private final int age;       // roky
-    private final double weight; // kg
-    private final double height; // metry
+    private final int age;
+    private final double weight;
+    private final double height;
 
     public Person(String name, int age, double weight, double height) {
         this.name = name;
