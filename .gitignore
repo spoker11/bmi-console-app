@@ -1,0 +1,19 @@
+# IntelliJ IDEA project files
+.idea/
+*.iml
+out/
+
+# VS Code project files
+.vscode/
+
+# Build outputs
+target/
+bin/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
